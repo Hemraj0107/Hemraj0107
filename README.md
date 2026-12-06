@@ -1,72 +1,97 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09001F,50:301060,100:00D9FF&height=230&section=header&text=V%20HEMRAJ&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=THE%20FUTURE%20IS%20BUILT%20WITH%20CODE&descAlignY=60&descSize=14"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:164E63&height=180&section=header&text=HEMRAJ%20V&fontSize=55&fontColor=67E8F9&animation=fadeIn"/>
 
-# Curious Mind. Creative Code. Intelligent Solutions.
+### Curious Mind. Creative Code. Intelligent Solutions.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Developer;AI+Enthusiast;Creative+Problem+Solver;Future+Technology+Explorer"/>
+**SOFTWARE ENGINEERING × ARTIFICIAL INTELLIGENCE**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Exploring+the+possibilities+of+AI;Engineering+practical+software;Experimenting+with+intelligent+systems;Turning+ideas+into+applications"/>
 
 </div>
 
 ---
 
-## ▸ THE DEVELOPER
+## 🧪 THE PROFILE
 
-I'm Hemraj, a Computer Science Engineering student interested in software development, artificial intelligence and building technology that solves practical problems.
+Welcome to my engineering space.
 
-- 🎓 Third-year CSE student
-- 💻 Software Development
-- 🤖 Artificial Intelligence
-- 🚀 Full-Stack Applications
-- 🧠 AI Agents and Automation
+I'm Hemraj, a CSE student exploring the intersection of software engineering and artificial intelligence.
+
+My goal is to understand technology by experimenting, developing projects and solving practical problems.
+
+### Research & Development Interests
+
+- Artificial Intelligence
+- AI Agents
+- Software Engineering
+- Intelligent Applications
+- Automation
 
 ---
 
-## ▸ MY TECHNOLOGIES
+## ⚙️ ENGINEERING TOOLKIT
 
-<p align="center">
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,html,css,bootstrap,nodejs,express,flask,mysql,git,github,vscode&perline=5"/>
-</p>
-
----
-
-## ▸ PROJECTS
-
-### 01. Smart Seat Management System
-An examination management platform featuring student seat lookup, seating allocation, schedules and invigilator management.
-
-**Stack:** Node.js | Express | MySQL | JavaScript
-
-[EXPLORE PROJECT](https://github.com/Hemraj0107/-smart-seat-management-system)
-
-### 02. NutriWise AI
-Exploring AI-powered personalized nutrition assistance.
-
-### 03. AI Agent Experiments
-Exploring intelligent agents and automation workflows.
-
----
-
-## ▸ GITHUB INSIGHTS
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=midnight-purple&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=midnight-purple&hide_border=true"/>
 
 </div>
 
 ---
 
-## ▸ CONNECT
+## 🔬 EXPERIMENTS & PROJECTS
+
+### PROJECT 01 — SMART SEAT MANAGEMENT
+
+**Category:** Full-Stack Engineering
+
+A platform for examination seating allocation, student lookup, scheduling and invigilator duty management.
+
+**Built with:** Node.js, Express.js, MySQL, HTML, CSS and JavaScript.
+
+[VIEW PROJECT](https://github.com/Hemraj0107/-smart-seat-management-system)
+
+### PROJECT 02 — NUTRIWISE AI
+
+**Category:** AI Application
+
+Exploring personalized nutrition assistance through AI.
+
+**Technologies:** Python, Flask, AI APIs.
+
+### PROJECT 03 — INTELLIGENT AGENTS
+
+**Category:** AI and Automation
+
+Exploring intelligent agents and task automation.
+
+---
+
+## 📈 DEVELOPMENT ACTIVITY
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github)](https://github.com/Hemraj0107)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/v-hemraj-a44555379/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/YOUR_USERNAME/)
+<img src="https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=react&hide_border=true"/>
 
-### CODE THE FUTURE. CREATE THE IMPOSSIBLE.
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=react&hide_border=true"/>
+
+</div>
+
+---
+
+## 🌐 NETWORK
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/Hemraj0107)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/v-hemraj-a44555379/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/YOUR_USERNAME/)
+
+</div>
+
+<div align="center">
+
+**IDEAS → EXPERIMENTS → ENGINEERING → INNOVATION**
 
 </div>
