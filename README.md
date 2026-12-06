@@ -80,13 +80,13 @@ Exploring intelligent agents, automation and AI-powered productivity application
 
 ## ◈ GITHUB STATISTICS
 
+## 📊 GITHUB INSIGHTS
+
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Hemraj0107&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 
 </div>
 
