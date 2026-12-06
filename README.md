@@ -4,7 +4,9 @@
 
 ### SOFTWARE ENGINEERING · ARTIFICIAL INTELLIGENCE
 
-**Engineering intelligent systems. Building solutions that matter.**
+<p align="center">
+  <b>Curious Mind. Creative Code. Intelligent Solutions.</b>
+</p>
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Aspiring+Software+Engineer;Exploring+Artificial+Intelligence;Building+Practical+Applications" />
@@ -116,6 +118,10 @@ Exploring intelligent agents that can assist with everyday tasks, information pr
 
 <a href="https://github.com/Hemraj0107">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/01__white__devil__07/">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
 <br><br>
