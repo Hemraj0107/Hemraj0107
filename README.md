@@ -108,21 +108,23 @@ Exploring intelligent agents that can assist with everyday tasks, information pr
 
 <div align="center">
 
-<a href="https://github.com/Hemraj0107">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-</a>
+### 🔥 CONTRIBUTION STREAK
 
-<a href="https://github.com/Hemraj0107">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Hemraj0107&theme=tokyonight&hide_border=true" width="85%" />
+
+<br><br>
+
+### 💻 EXPLORE MY REPOSITORIES
+
+<a href="https://github.com/Hemraj0107?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br><br>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=Hemraj0107&theme=tokyonight&hide_border=true" />
+### 📈 MY DEVELOPER JOURNEY
 
-<br><br>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hemraj0107&theme=tokyo-night&hide_border=true" />
+**Learning • Building • Experimenting • Improving**
 
 </div>
 
