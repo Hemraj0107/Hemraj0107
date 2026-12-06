@@ -1,89 +1,122 @@
-# V HEMRAJ
-### Computer Science Engineer | Software Developer | AI Enthusiast
+<div align="center">
 
-> Curious Mind. Creative Code. Intelligent Solutions.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:6366F1,50:8B5CF6,100:06B6D4&text=HEY,%20I'M%20HEMRAJ&fontSize=45&fontColor=FFFFFF&animation=fadeIn" />
 
----
+<h2>Curious Mind. Creative Code. Intelligent Solutions.</h2>
 
-## ABOUT
+<h3>
+Software Development | Artificial Intelligence | Technology
+</h3>
 
-Hello! I'm Hemraj, a Computer Science and Engineering student interested in building meaningful software applications.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=8B5CF6&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;I+love+building+things;Learning+%E2%80%A2+Creating+%E2%80%A2+Innovating;Let's+build+something+great!" />
 
-I enjoy solving problems through programming, developing full-stack applications and exploring Artificial Intelligence.
-
-- 🎓 Third-year CSE student
-- 💻 Software Development
-- 🤖 Artificial Intelligence
-- 🌐 Full-Stack Development
-- 🚀 Learning by building real-world projects
+</div>
 
 ---
 
-## TECHNICAL SKILLS
+## 👨‍💻 A LITTLE ABOUT ME
 
-**Languages:** Java, Python, C, C++, JavaScript
+Hey! I'm Hemraj.
 
-**Frontend:** HTML, CSS, Bootstrap
+I'm a CSE student who enjoys exploring technology and turning creative ideas into working applications.
 
-**Backend:** Node.js, Express.js, Flask
+I believe the best way to understand technology is to build with it.
 
-**Database:** MySQL
-
-**Tools:** Git, GitHub, VS Code
+### What I Do
+- Build web applications
+- Explore Artificial Intelligence
+- Learn new programming technologies
+- Experiment with practical project ideas
 
 ---
 
-## SELECTED PROJECTS
+## 🛠️ MY DEVELOPER TOOLBOX
+
+<div align="center">
+
+### Programming
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js"/>
+
+### Development
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,flask"/>
+
+### Database & Tools
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode"/>
+
+</div>
+
+---
+
+## 🚀 THINGS I'VE BUILT
+
+<div align="center">
+
+<a href="https://github.com/Hemraj0107/-smart-seat-management-system">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Hemraj0107&repo=-smart-seat-management-system&theme=tokyonight&hide_border=true"/>
+</a>
+
+</div>
 
 ### Smart Seat Management System
 
-An examination management system designed to simplify student seating allocation and examination administration.
+A web-based application for examination seating management, student seat lookup, schedules and invigilator duties.
 
-Features:
-- Student seat lookup
-- Examination schedule
-- Seating management
-- Invigilator duty allocation
-- CSV import
-
-Tech Stack: Node.js, Express, MySQL, HTML, CSS, JavaScript
-
-[GitHub Repository](https://github.com/Hemraj0107/-smart-seat-management-system)
+**Built using:** Node.js, Express, MySQL, HTML, CSS and JavaScript.
 
 ### NutriWise AI
 
-Exploring an AI-powered personalized nutrition assistant.
+Exploring AI-powered personalized nutrition assistance.
 
-Tech Stack: Python, Flask, AI APIs
+### AI Agent Experiments
 
-### AI Agent Projects
-
-Exploring intelligent agents and automation workflows.
+Exploring automation and intelligent applications.
 
 ---
 
-## CURRENT INTERESTS
+## 🧠 WHAT I'M LEARNING
 
-- Artificial Intelligence
-- AI Agents
-- Software Engineering
+- AI and Machine Learning
+- AI-powered applications
 - Backend Development
-- Application Architecture
+- Full-Stack Engineering
+- Intelligent Automation
 
 ---
 
-## GITHUB OVERVIEW
+## 📊 MY GITHUB ACTIVITY
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=default&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=radical&hide_border=true"/>
 
----
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=radical&hide_border=true"/>
 
-## LET'S CONNECT
-
-[LinkedIn](https://www.linkedin.com/in/v-hemraj-a44555379/) • [GitHub](https://github.com/Hemraj0107) • [Instagram](https://www.instagram.com/YOUR_USERNAME/)
+</div>
 
 ---
 
-**Curiosity drives innovation. Building is how I learn.**
+## 🌐 FIND ME ONLINE
+
+<div align="center">
+
+<a href="https://github.com/Hemraj0107">
+<img src="https://img.shields.io/badge/GitHub-Visit-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/v-hemraj-a44555379/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://www.instagram.com/YOUR_USERNAME/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
+</a>
+
+</div>
+
+<div align="center">
+
+### THANKS FOR VISITING MY PROFILE! 👋
+
+**Keep learning. Keep building. Keep creating.**
+
+</div>
