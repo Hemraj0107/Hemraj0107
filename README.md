@@ -1,116 +1,135 @@
-\<div align="center">
+<div align="center">
 
 # V HEMRAJ
 
 ### SOFTWARE ENGINEERING · ARTIFICIAL INTELLIGENCE
 
-**Building intelligent applications. Engineering practical solutions.**
+**Engineering intelligent systems. Building solutions that matter.**
 
-Computer Science & Engineering Student | Aspiring Software Engineer
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Aspiring+Software+Engineer;Exploring+Artificial+Intelligence;Building+Practical+Applications" />
+</p>
 
-\<br/>
-
-\<a href="[https://github.com/Hemraj0107](https://github.com/Hemraj0107)">   \<img src="[https://img.shields.io/badge/GitHub-Hemraj0107-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Hemraj0107-181717?style=for-the-badge\&logo=github)"/> \</a>
-
-\<a href="[https://www.linkedin.com/in/v-hemraj-a44555379/](https://www.linkedin.com/in/v-hemraj-a44555379/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a>
-
-\</div>
+</div>
 
 ---
 
-## ABOUT ME
+## `01` — ABOUT ME
 
-I'm a third-year Computer Science and Engineering student passionate about software development, artificial intelligence, and building technology that solves real-world problems.
+I'm a Computer Science and Engineering student passionate about building practical software and exploring intelligent technologies.
 
-I enjoy transforming ideas into working applications, exploring emerging technologies, and continuously improving my engineering skills through hands-on projects.
+- 🎓 Third-year CSE student
+- 💻 Interested in Software Engineering and AI
+- 🚀 Building projects that solve real-world problems
+- 🧠 Exploring AI applications, intelligent systems and full-stack development
+- 🌱 Constantly learning, experimenting and improving
 
-- 🎓 Computer Science & Engineering Student
-- 📈 CGPA: 8.05
-- 💻 Interested in Software Engineering and Full-Stack Development
-- 🤖 Exploring Artificial Intelligence and AI Agents
-- 🚀 Focused on building practical, real-world applications
-
----
-
-## TECHNICAL ARSENAL
-
-**Programming Languages**
-
-
-
-
-\
-
-
-**Frontend Development**
-
-
-\
-
-
-**Backend & Database**
-
-
-
-\
-
-
-**Tools & Platforms**
-
-
-\
-
+**My philosophy:** Learn deeply. Build practically. Improve continuously.
 
 ---
 
-## FEATURED PROJECTS
+## `02` — TECHNICAL ARSENAL
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,javascript" />
+</p>
+
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,flask" />
+</p>
+
+### Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+</p>
+
+---
+
+## `03` — FEATURED ENGINEERING PROJECTS
 
 ### 01. Smart Seat Management System
 
-An automated examination management platform designed to simplify student seating allocation and invigilator duty management.
+An examination management application designed to simplify seating allocation and examination administration.
 
-**Technologies:** Node.js · Express.js · MySQL · HTML · CSS · JavaScript
+**Core features**
+- Automated examination seating management
+- Student seat lookup
+- Examination schedule viewing
+- Invigilator duty management
+- CSV-based student data import
+
+**Technology:** Node.js · Express.js · MySQL · HTML · CSS · JavaScript
 
 [Explore Repository](https://github.com/Hemraj0107/-smart-seat-management-system)
 
+---
+
 ### 02. NutriWise AI
 
-An AI-powered personalized nutrition application exploring intelligent recommendations and AI integration.
+An AI-powered nutrition application concept exploring personalized nutrition assistance.
 
-**Technologies:** Python · Flask · AI APIs
-
-*Add repository link when published.*
+**Exploring:** Python · Flask · AI APIs
 
 ---
 
-## CURRENTLY EXPLORING
+### 03. AI Agent Development
 
-- Artificial Intelligence and AI Agents
-- Full-Stack Software Development
-- Intelligent Application Development
-- Backend Engineering and API Integration
-- Building scalable technology products
+Exploring intelligent agents that can assist with everyday tasks, information processing and productivity workflows.
+
+**Focus:** AI APIs · Python · Automation · Agent workflows
 
 ---
 
-## GITHUB STATISTICS
+## `04` — CURRENTLY EXPLORING
 
-\<div align="center">
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Hemraj0107\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\<img width="90%" src="[https://streak-stats.demolab.com?user=Hemraj0107&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Hemraj0107\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
+- Artificial Intelligence and AI-powered applications
+- Intelligent agents and automation
+- Backend engineering and API development
+- Full-stack application development
+- Software architecture and problem-solving
 
 ---
 
-\<div align="center">
+## `05` — GITHUB ACTIVITY
 
-### BUILD. INNOVATE. AUTOMATE.
+<div align="center">
 
-*Always learning. Always building.*
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
 
-\</div>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=transparent&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Hemraj0107&theme=transparent&hide_border=true" />
+
+</div>
+
+---
+
+## `06` — CONNECT
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/v-hemraj-a44555379/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Hemraj0107">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br><br>
+
+**Open to learning, collaboration and building meaningful technology.**
+
+</div>
+
+---
+
+<div align="center">
+
+### BUILD. LEARN. INNOVATE.
+
+*One project at a time.*
+
+</div>
