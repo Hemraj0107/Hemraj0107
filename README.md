@@ -85,11 +85,17 @@ Exploring automation and intelligent applications.
 
 ## 📊 MY GITHUB ACTIVITY
 
+## 📊 MY GITHUB ACTIVITY
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=radical&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hemraj0107&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=radical&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemraj0107&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br><br>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hemraj0107&theme=tokyo-night&hide_border=true" />
 
 </div>
 
